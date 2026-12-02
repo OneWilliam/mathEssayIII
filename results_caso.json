@@ -1,0 +1,145 @@
+{
+  "origen": "mezcla sintetica (voz 1 + ruido rosa, SNR 5 dB)",
+  "parametros": {
+    "fs": 16000,
+    "n_fft": 512,
+    "hop": 128,
+    "duracion_s": 4.0,
+    "n_muestras": 64000,
+    "n_tramas": 505,
+    "resolucion_hz": 31.25,
+    "ventana_ms": 32.0,
+    "salto_ms": 8.0
+  },
+  "trama": {
+    "indice": 150,
+    "inicio_s": 1.2,
+    "fin_s": 1.232
+  },
+  "detalle_bins": [
+    {
+      "formante": "F1",
+      "bin": 21,
+      "frecuencia_hz": 656.25,
+      "X_real": 2.695669148908313,
+      "X_imag": -24.99017574861788,
+      "magnitud": 25.135145038515,
+      "fase_rad": -1.463342654327093,
+      "fase_grados": -83.84335807441377,
+      "ruido_psd": 74.48379878208115,
+      "gamma": 8.482052828100032,
+      "G_substraccion": 0.8741899242335689,
+      "G_wiener": 0.8770171544312708,
+      "magnitud_substraccion": 21.972890536819193,
+      "magnitud_wiener": 22.0439533778957,
+      "magnitud_verdadera": 24.673586683647912,
+      "error_substraccion_db": -1.0069018650710435,
+      "error_wiener_db": -0.9788560318702806
+    },
+    {
+      "formante": "F2",
+      "bin": 35,
+      "frecuencia_hz": 1093.75,
+      "X_real": 51.157287816990674,
+      "X_imag": -13.191560936244485,
+      "magnitud": 52.830723795203426,
+      "fase_rad": -0.2523651354695009,
+      "fase_grados": -14.459457158649675,
+      "ruido_psd": 49.54181778586771,
+      "gamma": 56.33796863871349,
+      "G_substraccion": 0.982089589848314,
+      "G_wiener": 0.9844917348705757,
+      "magnitud_substraccion": 51.884503863420896,
+      "magnitud_wiener": 52.011410923608025,
+      "magnitud_verdadera": 55.42701771792116,
+      "error_substraccion_db": -0.5736768707274822,
+      "error_wiener_db": -0.5524575327091406
+    },
+    {
+      "formante": "F3",
+      "bin": 85,
+      "frecuencia_hz": 2656.25,
+      "X_real": 3.0379689548857027,
+      "X_imag": -3.502726730277214,
+      "magnitud": 4.636631311399239,
+      "fase_rad": -0.8563352580595991,
+      "fase_grados": -49.064396135061244,
+      "ruido_psd": 10.771168823020474,
+      "gamma": 1.9959161601757547,
+      "G_substraccion": 0.1414213562373095,
+      "G_wiener": 0.03399588301905295,
+      "magnitud_substraccion": 0.6557186884304553,
+      "magnitud_wiener": 0.1576263756648066,
+      "magnitud_verdadera": 0.16593033948664174,
+      "error_substraccion_db": 11.935835195877708,
+      "error_wiener_db": -0.4459382377802007
+    }
+  ],
+  "solapamiento": {
+    "muestra": 19456,
+    "aportes": [
+      {
+        "trama": 149,
+        "indice_ventana": 384,
+        "w2": 0.2500000000000001
+      },
+      {
+        "trama": 150,
+        "indice_ventana": 256,
+        "w2": 1.0
+      },
+      {
+        "trama": 151,
+        "indice_ventana": 128,
+        "w2": 0.24999999999999994
+      },
+      {
+        "trama": 152,
+        "indice_ventana": 0,
+        "w2": 0.0
+      }
+    ],
+    "suma_w2": 1.5
+  },
+  "laplace": {
+    "F1_hz": 650.0,
+    "B_hz": 80.0,
+    "w0_rad_s": 4084.070449666731,
+    "w0_cuadrado": 16679631.437841013,
+    "polos_s": [
+      [
+        -40.0,
+        4083.874561962084
+      ],
+      [
+        -40.0,
+        -4083.874561962084
+      ]
+    ],
+    "polos_z": [
+      [
+        0.965569499285436,
+        0.2505349337671767
+      ],
+      [
+        0.965569499285436,
+        -0.2505349337671767
+      ]
+    ],
+    "modulo_z": 0.9975430872839784,
+    "angulo_z_rad": 0.2538702107487831,
+    "frecuencia_digital_hz": 646.4751831112007,
+    "tau_analogico_ms": 25.0,
+    "tau_digital_ms": 25.407166315755372,
+    "b_digital": [
+      0.015988303104294815,
+      0.03197660620858963,
+      0.015988303104294815
+    ],
+    "a_digital": [
+      1.0,
+      -1.931138998570872,
+      0.9950922109880513
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "fourier": [
+    {
+      "caso": "Pulso rectangular",
+      "error_rel_max": 1.6303874010083633e-16,
+      "puntos": 4
+    },
+    {
+      "caso": "Exponencial causal",
+      "error_rel_max": 1.4826628942585673e-05,
+      "puntos": 4
+    },
+    {
+      "caso": "Gaussiana",
+      "error_rel_max": 8.018171549825863e-15,
+      "puntos": 4
+    },
+    {
+      "caso": "Seno amortiguado",
+      "error_rel_max": 1.8170463464204762e-06,
+      "puntos": 3
+    }
+  ],
+  "parseval_pulso": {
+    "energia_tiempo": 0.002,
+    "energia_frecuencia": 0.002000001626316374,
+    "error_relativo": 8.131581870525484e-07
+  },
+  "laplace": [
+    {
+      "caso": "Escalon u(t)",
+      "error_rel": 1.2511972132366256e-13
+    },
+    {
+      "caso": "Exponencial e^{-at}",
+      "error_rel": 2.1531720134822256e-15
+    },
+    {
+      "caso": "Rampa t u(t)",
+      "error_rel": 1.0230096918185415e-13
+    },
+    {
+      "caso": "Seno amortiguado",
+      "error_rel": 3.940669816189609e-06
+    }
+  ],
+  "edo_rc": {
+    "RC_segundos": 0.001,
+    "polo_s": -1000.0,
+    "error_impulso": 5.3944404498906804e-14,
+    "error_escalon": 3.9113157157544265e-13,
+    "y_final": 0.9975212478237248
+  }
+}

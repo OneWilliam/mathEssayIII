@@ -1,0 +1,31 @@
+{
+  "fuente": "LibriVox, Short Poetry Collection 173 (dominio publico)",
+  "duracion_s": 4.0,
+  "escenario_1_ruido": {
+    "si_sdr_mezcla": 5.049074519154725,
+    "si_sdr_substraccion": 7.431781125642901,
+    "si_sdr_wiener": 8.46370318343438
+  },
+  "escenario_2_separacion": {
+    "si_sdr_mezcla_A": -0.6963718367423577,
+    "si_sdr_mezcla_B": -0.7262290499244974,
+    "irm_A": 12.335104708572263,
+    "irm_B": 12.412058641194491,
+    "nmf_A": 4.665310889306619,
+    "nmf_B": 3.541166671667516,
+    "bss_irm": {
+      "sdr": 12.369392718775723,
+      "sir": 25.8648034463114,
+      "sar": 12.586133213459902
+    },
+    "bss_nmf": {
+      "sdr": 4.075256208177762,
+      "sir": 13.310811925370981,
+      "sar": 4.880555836858062
+    },
+    "componentes_por_fuente": [
+      3,
+      3
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Typst / compilación
+*.aux
+*.log
+*.toc
+_oleafly_entry.pdf
+
+# Salidas regenerables: se conservan a propósito para que el ensayo sea
+# verificable sin ejecutar nada. Descomentar si se prefiere un repo limpio.
+# figures/*.png
+# audio/*.wav
+# results.json
+# results_transformadas.json
