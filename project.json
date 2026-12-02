@@ -1,0 +1,16 @@
+{
+  "name": "Ensayo 2",
+  "main_doc": "main.typ",
+  "engine": "typst",
+  "typst": {
+    "version": "0.15.1"
+  },
+  "checkpoints": {
+    "mode": "engine_dependencies"
+  },
+  "color": "#98f5e1",
+  "kind": "image",
+  "exports": [],
+  "hidden": false,
+  "forked_from": null
+}
